@@ -1,1 +1,1 @@
-[FAQ](https://www.seadatanet.org/Software/OCTOPUS/FAQ)
+[See existing FAQ on SeaDataNet main portal](https://www.seadatanet.org/Software/OCTOPUS/FAQ)
